@@ -1,0 +1,8 @@
+Deterministic merge rules:
+- Never change a bullet's section.
+- Reject updates that exceed 240 characters.
+- Normalize tags to lowercase kebab case and deduplicate.
+- Exact text duplicates increment helpful_count instead of inserting new bullets.
+- Prefer oldest bullet on semantic near duplicates.
+- Increase helpful_count for used bullets and harmful_count when violations occur.
+- No LLM calls are performed here.
